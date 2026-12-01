@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Aoc2026/Aoc2026.csproj" />
+  </Folder>
+</Solution>
